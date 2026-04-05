@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MP THE CHEF | Luxury Private Dining NZ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@100;300;400;600&display=swap');
+
+        :root {
+            --gold: #c5a059;
+            --dark: #0f0f0f;
+            --stone: #1a1a1a;
+            --cream: #faf9f6;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark);
+            color: var(--cream);
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1920&q=90');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-gold {
+            background: linear-gradient(45deg, #b38728, #d4af37);
+            color: white;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(179, 135, 40, 0.3);
+        }
+
+        .menu-card {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(197, 160, 89, 0.1);
+            transition: border 0.4s ease;
+        }
+
+        .menu-card:hover {
+            border: 1px solid rgba(197, 160, 89, 0.5);
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, var(--gold), transparent);
+            width: 150px;
+            margin: 2rem auto;
+        }
+
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--gold);
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Gallery Item Hover */
+        .gallery-item img {
+            transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--dark); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <!-- Luxury Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-500 bg-black/40 backdrop-blur-lg border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 sm:px-10">
+            <div class="flex justify-between h-24 items-center">
+                <div class="flex flex-col leading-none">
+                    <span class="text-4xl font-light tracking-tighter serif uppercase text-white">MP</span>
+                    <span class="text-[9px] tracking-[0.5em] uppercase font-bold text-amber-500/80">The Private Chef</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-12 text-[10px] font-bold uppercase tracking-[0.3em]">
+                    <a href="#about" class="nav-link text-white/80 hover:text-white">Our Story</a>
+                    <a href="#services" class="nav-link text-white/80 hover:text-white">Experience</a>
+                    <a href="#menu" class="nav-link text-white/80 hover:text-white">Menu</a>
+                    <a href="#gallery" class="nav-link text-white/80 hover:text-white">Gallery</a>
+                    <a href="mailto:poudelmausham34@gmail.com" class="text-white hover:text-amber-500 transition-colors">
+                        <i class="fas fa-envelope mr-2"></i> poudelmausham34@gmail.com
+                    </a>
+                </div>
+
+                <a href="#contact" class="hidden lg:block btn-gold px-8 py-3 text-[10px] uppercase tracking-[0.2em] font-bold rounded-sm">
+                    Book Experience
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center text-center hero-section">
+        <div class="max-w-5xl px-6">
+            <div class="mb-6 inline-block">
+                <span class="block h-[1px] w-12 bg-amber-500 mx-auto mb-4"></span>
+                <span class="text-xs uppercase tracking-[0.6em] text-amber-500 font-bold">New Zealand | Worldwide</span>
+            </div>
+            <h1 class="text-6xl md:text-9xl mb-8 leading-none serif font-light text-white">
+                Artistry on <br><span class="italic font-normal gold-gradient-text">every plate.</span>
+            </h1>
+            <p class="text-lg md:text-xl mb-12 font-light text-stone-300 max-w-2xl mx-auto leading-relaxed">
+                Chef MP brings the theatre of high-end gastronomy into your private sanctuary. Sophisticated, seasonal, and strictly bespoke.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="#contact" class="btn-gold px-12 py-5 text-xs font-bold uppercase tracking-[0.3em]">Secure Your Date</a>
+                <a href="#gallery" class="bg-white/5 backdrop-blur-md border border-white/20 px-12 py-5 text-xs font-bold uppercase tracking-[0.3em] hover:bg-white/10 transition">View Memories</a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-40">
+            <i class="fas fa-chevron-down text-white"></i>
+        </div>
+    </header>
+
+    <!-- The Story -->
+    <section id="about" class="py-32 bg-[#0a0a0a] overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-10">
+            <div class="grid lg:grid-cols-2 gap-24 items-center">
+                <div class="relative group">
+                    <div class="absolute -inset-4 border border-amber-500/20 translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-700"></div>
+                    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=1000&q=80" alt="Plating" class="relative z-10 w-full h-[650px] object-cover grayscale-[30%] group-hover:grayscale-0 transition duration-700">
+                    <div class="absolute -bottom-8 -left-8 z-20 bg-amber-600/90 backdrop-blur-md p-10 max-w-xs text-white">
+                        <h4 class="serif text-3xl mb-2">Excellence</h4>
+                        <p class="text-xs tracking-widest leading-loose font-light">Meticulously sourced ingredients from New Zealand's finest producers.</p>
+                    </div>
+                </div>
+                <div class="space-y-10">
+                    <div>
+                        <span class="text-amber-500 text-xs font-bold tracking-[0.4em] uppercase">The Vision</span>
+                        <h2 class="text-5xl md:text-7xl serif mt-4 mb-8 text-white">Culinary Narrative <br><span class="italic text-amber-500/80">by Chef MP.</span></h2>
+                        <div class="w-24 h-[1px] bg-amber-500/50"></div>
+                    </div>
+                    <p class="text-stone-400 leading-loose text-lg font-light">
+                        Chef MP bridges the gap between traditional French techniques and New Zealand's vibrant, contemporary food scene. Every dish is a testament to the harmony of seasonal produce and technical precision.
+                    </p>
+                    <p class="text-stone-400 leading-loose font-light">
+                        Specializing in <span class="text-white font-medium">Boutique Weddings</span>, <span class="text-white font-medium">In-Villa Vacation Dining</span>, and <span class="text-white font-medium">Exclusive Events</span>, we don't just provide catering—we craft atmosphere.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 pt-6">
+                        <div>
+                            <span class="block text-3xl serif text-white">100%</span>
+                            <span class="text-[10px] uppercase tracking-widest text-stone-500">Bespoke Menu Planning</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl serif text-white">NZ</span>
+                            <span class="text-[10px] uppercase tracking-widest text-stone-500">Available Nationwide</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-32 bg-stone-900/40 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <h2 class="text-5xl md:text-6xl serif text-white">Exceptional <span class="italic">Services</span></h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="group relative bg-black p-1">
+                    <div class="overflow-hidden h-[450px]">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-80 transition duration-1000">
+                    </div>
+                    <div class="absolute inset-0 flex flex-col justify-end p-10 bg-gradient-to-t from-black via-black/40 to-transparent">
+                        <h3 class="text-2xl serif text-white mb-2">Private Dining</h3>
+                        <p class="text-xs text-stone-400 leading-relaxed font-light opacity-0 group-hover:opacity-100 transition-opacity duration-500">Fine dining precision served in the intimacy of your own residence.</p>
+                    </div>
+                </div>
+                <div class="group relative bg-black p-1">
+                    <div class="overflow-hidden h-[450px]">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Wedding Catering" class="w-full h-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-80 transition duration-1000">
+                    </div>
+                    <div class="absolute inset-0 flex flex-col justify-end p-10 bg-gradient-to-t from-black via-black/40 to-transparent">
+                        <h3 class="text-2xl serif text-white mb-2">Boutique Weddings</h3>
+                        <p class="text-xs text-stone-400 leading-relaxed font-light opacity-0 group-hover:opacity-100 transition-opacity duration-500">Bespoke catering for elopements and micro-weddings that demand perfection.</p>
+                    </div>
+                </div>
+                <div class="group relative bg-black p-1">
+                    <div class="overflow-hidden h-[450px]">
+                        <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover opacity-60 group-hover:scale-110 group-hover:opacity-80 transition duration-1000">
+                    </div>
+                    <div class="absolute inset-0 flex flex-col justify-end p-10 bg-gradient-to-t from-black via-black/40 to-transparent">
+                        <h3 class="text-2xl serif text-white mb-2">Vacation Chef</h3>
+                        <p class="text-xs text-stone-400 leading-relaxed font-light opacity-0 group-hover:opacity-100 transition-opacity duration-500">Full-service culinary residency for luxury villas and vacation estates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Culinary Memories Gallery -->
+    <section id="gallery" class="py-32 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-24">
+                <span class="text-amber-500 font-bold tracking-[0.6em] uppercase text-[10px]">A Visual Journey</span>
+                <h2 class="text-5xl md:text-6xl serif mt-6 text-white italic">Culinary Memories</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <!-- Mosaic Gallery Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mb-24">
+                <div class="gallery-item relative aspect-square overflow-hidden bg-stone-900 group">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative aspect-square overflow-hidden bg-stone-900 group md:row-span-2 md:h-full">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&h=1200&q=80" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative aspect-square overflow-hidden bg-stone-900 group">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative aspect-square overflow-hidden bg-stone-900 group">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative aspect-square overflow-hidden bg-stone-900 group">
+                    <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative aspect-square overflow-hidden bg-stone-900 group">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative aspect-square overflow-hidden bg-stone-900 group">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+                        <i class="fab fa-instagram text-white text-3xl"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instagram Link Section -->
+            <div class="text-center">
+                <div class="mb-8 flex justify-center space-x-4 items-center">
+                    <div class="h-[1px] w-12 bg-white/20"></div>
+                    <i class="fab fa-instagram text-amber-500 text-2xl"></i>
+                    <div class="h-[1px] w-12 bg-white/20"></div>
+                </div>
+                <p class="text-stone-400 mb-10 text-sm font-light tracking-widest uppercase">Stay connected to my daily culinary journey</p>
+                <a href="https://www.instagram.com/chef_mausham/" target="_blank" class="inline-block border border-amber-500/50 px-10 py-4 text-[10px] font-bold uppercase tracking-[0.4em] hover:bg-amber-500 hover:text-white transition-all duration-500">
+                    @chef_mausham
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Menu -->
+    <section id="menu" class="py-32 bg-stone-900/20 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-32">
+                <span class="text-amber-500 font-bold tracking-[0.6em] uppercase text-[10px]">The Signature Tasting</span>
+                <h2 class="text-6xl serif mt-6 text-white italic">The Collection</h2>
+            </div>
+            
+            <!-- Category: Starters -->
+            <div class="mb-32">
+                <div class="flex items-center space-x-6 mb-16">
+                    <span class="text-amber-500 text-sm tracking-[0.4em] uppercase font-bold">I. Starters</span>
+                    <div class="flex-grow h-[1px] bg-white/10"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="menu-card p-10 group">
+                        <h4 class="serif text-2xl mb-3 text-stone-200 group-hover:text-amber-500 transition">Heirloom Blue Corn Crisps</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">Hand-cut blue corn served with refined avocado and cilantro smash, prepared with fresh aromatics.</p>
+                    </div>
+                    <div class="menu-card p-10 group">
+                        <h4 class="serif text-2xl mb-3 text-stone-200 group-hover:text-amber-500 transition">Pan-Seared Paneer</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">With Rock Melon & Red Onion Slaw. Finished with a light, hand-pressed citrus vinaigrette.</p>
+                    </div>
+                    <div class="menu-card p-10 group">
+                        <h4 class="serif text-2xl mb-3 text-stone-200 group-hover:text-amber-500 transition">Hearth-Baked Focaccia</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">Infused with rosemary and sea salt, served alongside premium cultured herb butter.</p>
+                    </div>
+                    <div class="menu-card p-10 group">
+                        <h4 class="serif text-2xl mb-3 text-stone-200 group-hover:text-amber-500 transition">Gourmet Slider Trio</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">Artisan brioche sliders featuring slow-braised beef, pulled pork, and artisan chicken.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: Mains -->
+            <div class="mb-32">
+                <div class="flex items-center space-x-6 mb-16">
+                    <span class="text-amber-500 text-sm tracking-[0.4em] uppercase font-bold">II. Mains</span>
+                    <div class="flex-grow h-[1px] bg-white/10"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="menu-card p-10 group">
+                        <h4 class="serif text-2xl mb-3 text-stone-200 group-hover:text-amber-500 transition">Wild-Caught Cod Fillet</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">Served with crisp triple-cooked hand-cut fries, seasonal NZ greens, and house-made tartar.</p>
+                    </div>
+                    <div class="menu-card p-10 group">
+                        <h4 class="serif text-2xl mb-3 text-stone-200 group-hover:text-amber-500 transition">Stone-Oven Pizza</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">Hand-stretched dough. Choice of Aged Cheese Blend or Premium Hawaiian Medley.</p>
+                    </div>
+                    <div class="menu-card p-10 group md:col-span-2 text-center">
+                        <h4 class="serif text-3xl mb-3 text-stone-200 group-hover:text-amber-500 transition">Signature Skewers</h4>
+                        <p class="text-amber-500/60 text-xs tracking-widest uppercase mb-4">Beef | Pork | Chicken | Vegetarian</p>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed max-w-lg mx-auto">Expertly grilled over open flame and served with a trio of house-infused dipping sauces.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category: Desserts -->
+            <div>
+                <div class="flex items-center space-x-6 mb-16">
+                    <span class="text-amber-500 text-sm tracking-[0.4em] uppercase font-bold">III. Finale</span>
+                    <div class="flex-grow h-[1px] bg-white/10"></div>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="menu-card p-10 text-center">
+                        <h4 class="serif text-2xl mb-3 text-stone-200">French Crème Brûlée</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">Madagascar vanilla bean custard with a hand-torched caramel crust.</p>
+                    </div>
+                    <div class="menu-card p-10 text-center">
+                        <h4 class="serif text-2xl mb-3 text-stone-200">Five-Layer Ganache Cake</h4>
+                        <p class="text-stone-500 text-sm font-light leading-relaxed">Rich chocolate sponge, dark ganache, and a touch of house-made salted caramel.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-24 text-center">
+                <a href="#contact" class="btn-gold px-12 py-5 text-xs font-bold uppercase tracking-[0.3em] inline-block">Design Your Custom Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Experience -->
+    <section id="contact" class="py-32 bg-black border-t border-white/5">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col lg:flex-row shadow-2xl">
+            <div class="lg:w-2/5 bg-stone-900 p-16 space-y-12">
+                <div>
+                    <h2 class="text-4xl serif text-white mb-6">Reservation <br><span class="italic text-amber-500">Inquiry</span></h2>
+                    <p class="text-stone-400 text-sm font-light leading-loose">Let’s discuss your vision. Our team responds to all formal enquiries within 24 hours.</p>
+                </div>
+                <div class="space-y-6 text-[10px] tracking-[0.4em] uppercase font-bold text-stone-300">
+                    <div class="flex items-center">
+                        <i class="fas fa-phone text-amber-500 w-8"></i> New Zealand Wide
+                    </div>
+                    <a href="mailto:poudelmausham34@gmail.com" class="flex items-center hover:text-amber-500 transition">
+                        <i class="fas fa-envelope text-amber-500 w-8"></i> poudelmausham34@gmail.com
+                    </a>
+                    <div class="flex items-center">
+                        <i class="fas fa-map-marker-alt text-amber-500 w-8"></i> Auckland / Queenstown
+                    </div>
+                    <div class="flex items-center">
+                        <a href="https://www.instagram.com/chef_mausham/" target="_blank" class="hover:text-amber-500 transition">
+                            <i class="fab fa-instagram text-amber-500 w-8"></i> @chef_mausham
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-3/5 bg-[#0f0f0f] p-16 border border-white/5">
+                <form id="mpBookingForm" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-1">
+                        <label class="text-[9px] uppercase tracking-widest text-stone-500 font-bold">Your Name</label>
+                        <input type="text" required class="w-full bg-transparent border-b border-white/10 py-3 text-white focus:outline-none focus:border-amber-500 transition">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[9px] uppercase tracking-widest text-stone-500 font-bold">Email Address</label>
+                        <input type="email" required class="w-full bg-transparent border-b border-white/10 py-3 text-white focus:outline-none focus:border-amber-500 transition">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[9px] uppercase tracking-widest text-stone-500 font-bold">Event Date</label>
+                        <input type="date" required class="w-full bg-transparent border-b border-white/10 py-3 text-white focus:outline-none focus:border-amber-500 transition">
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[9px] uppercase tracking-widest text-stone-500 font-bold">Guest Count</label>
+                        <input type="number" required class="w-full bg-transparent border-b border-white/10 py-3 text-white focus:outline-none focus:border-amber-500 transition">
+                    </div>
+                    <div class="md:col-span-2 space-y-1">
+                        <label class="text-[9px] uppercase tracking-widest text-stone-500 font-bold">Enquiry Details</label>
+                        <textarea rows="4" placeholder="Dietary needs, preferred cuisine, location..." class="w-full bg-transparent border-b border-white/10 py-3 text-white focus:outline-none focus:border-amber-500 transition"></textarea>
+                    </div>
+                    <div class="md:col-span-2 pt-8">
+                        <button type="submit" class="btn-gold w-full py-5 text-[10px] font-bold uppercase tracking-[0.4em]">Send Formal Inquiry</button>
+                    </div>
+                </form>
+                <div id="success" class="hidden text-center py-20 animate-pulse">
+                    <h3 class="text-3xl serif text-amber-500 mb-4 tracking-wider uppercase">Enquiry Received</h3>
+                    <p class="text-stone-400 font-light italic">A confirmation has been sent to your email. <br>Chef MP will contact you shortly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Footer -->
+    <footer class="bg-black py-24 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col leading-none mb-12">
+                <span class="text-5xl font-light tracking-tighter serif uppercase text-white">MP</span>
+                <span class="text-[10px] tracking-[0.6em] uppercase font-bold text-amber-500/60 mt-2">The Private Chef</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-x-12 gap-y-6 mb-12 text-stone-500 text-[10px] tracking-[0.3em] uppercase font-bold">
+                <a href="#about" class="hover:text-amber-500 transition">The Story</a>
+                <a href="#services" class="hover:text-amber-500 transition">Experiences</a>
+                <a href="#gallery" class="hover:text-amber-500 transition">Gallery</a>
+                <a href="#menu" class="hover:text-amber-500 transition">Menu Selection</a>
+                <a href="mailto:poudelmausham34@gmail.com" class="hover:text-amber-500 transition">Contact</a>
+            </div>
+            <div class="w-32 h-[1px] bg-white/10 mx-auto mb-10"></div>
+            <p class="text-[9px] text-stone-600 uppercase tracking-[0.5em]">&copy; 2024 MP THE CHEF PRIVATE SERVICES. NZ & WORLDWIDE.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mpBookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('success').classList.remove('hidden');
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-black/95');
+                nav.classList.remove('bg-black/40');
+                nav.classList.add('h-20');
+                nav.classList.remove('h-24');
+            } else {
+                nav.classList.remove('bg-black/95');
+                nav.classList.add('bg-black/40');
+                nav.classList.remove('h-20');
+                nav.classList.add('h-24');
+            }
+        });
+    </script>
+</body>
+</html>
